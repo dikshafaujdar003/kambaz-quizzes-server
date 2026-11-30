@@ -12,7 +12,8 @@
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
     "express": "^5.1.0",
-    "express-session": "^1.18.1"
+    "express-session": "^1.18.1",
+    "mongoose": "^9.13.1"
   },
   "devDependencies": {
     "@types/cors": "^2.8.17",
