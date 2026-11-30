@@ -1,0 +1,50 @@
+[
+  {
+    "_id": "QN1",
+    "quiz": "QZ1",
+    "type": "MULTIPLE_CHOICE",
+    "title": "Heading tag",
+    "points": 4,
+    "question": "Which tag creates the largest heading?",
+    "choices": [
+      { "_id": "C1", "text": "<h1>", "correct": true },
+      { "_id": "C2", "text": "<h6>", "correct": false },
+      { "_id": "C3", "text": "<head>", "correct": false }
+    ],
+    "correctTrueFalse": true,
+    "possibleAnswers": []
+  },
+  {
+    "_id": "QN2",
+    "quiz": "QZ1",
+    "type": "TRUE_FALSE",
+    "title": "Self-closing",
+    "points": 2,
+    "question": "The <img> element needs a closing tag.",
+    "choices": [],
+    "correctTrueFalse": false,
+    "possibleAnswers": []
+  },
+  {
+    "_id": "QN3",
+    "quiz": "QZ1",
+    "type": "FILL_IN_BLANK",
+    "title": "Links",
+    "points": 4,
+    "question": "The attribute that holds a link's URL is ____.",
+    "choices": [],
+    "correctTrueFalse": true,
+    "possibleAnswers": ["href"]
+  },
+  {
+    "_id": "QN4",
+    "quiz": "QZ3",
+    "type": "TRUE_FALSE",
+    "title": "Newton",
+    "points": 5,
+    "question": "Rockets work because of Newton's third law.",
+    "choices": [],
+    "correctTrueFalse": true,
+    "possibleAnswers": []
+  }
+]
